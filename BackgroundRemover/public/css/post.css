@@ -1,0 +1,254 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-family: "Segoe UI", sans-serif;
+
+    background:
+        linear-gradient(
+            135deg,
+            #0f172a,
+            #1e293b,
+            #2563eb
+        );
+
+    overflow: hidden;
+}
+
+header {
+    width: 100%;
+    height: 5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    top: 0;
+}
+
+header .navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to right, rgb(116, 255, 255),rgb(157, 255, 255),rgb(120, 230, 255),rgb(136, 198, 255));
+}
+
+header .navbar .logo h1 {
+    color: rgb(255, 255, 255);
+    letter-spacing: 0.3rem;
+    font-weight: bold;
+    text-shadow: 2px 4px 5px rgba(0,0,0,0.2);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin-left:1rem ;
+}
+
+header .navbar .account {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    margin-right: 1rem;
+}
+
+header .navbar .account .button-register {
+    background: rgb(255, 255, 255);
+    padding: 1rem;
+    border-radius: 1rem;
+    cursor: pointer;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 1.2rem;
+}
+
+header .navbar .account .button-login {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 1.2rem;
+    cursor: pointer;
+}
+
+.container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.card {
+    width: 100%;
+    max-width: 550px;
+
+    padding: 40px;
+
+    background: rgba(255,255,255,0.08);
+
+    backdrop-filter: blur(15px);
+
+    border: 1px solid rgba(255,255,255,0.15);
+
+    border-radius: 24px;
+
+    box-shadow:
+        0 20px 40px rgba(0,0,0,0.3);
+
+    text-align: center;
+}
+
+.card h1 {
+    color: white;
+    font-size: 2.3rem;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: rgba(255,255,255,0.7);
+    margin-bottom: 30px;
+}
+
+.upload-box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 100%;
+    height: 180px;
+
+    border: 2px dashed rgba(255,255,255,0.3);
+
+    border-radius: 20px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.upload-box:hover {
+    background: rgba(255,255,255,0.05);
+    border-color: #60a5fa;
+}
+
+.upload-box span {
+    color: white;
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+.upload-box input {
+    display: none;
+}
+
+button {
+    margin-top: 25px;
+
+    width: 100%;
+    height: 55px;
+
+    border: none;
+    border-radius: 15px;
+
+    font-size: 1rem;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    color: white;
+
+    background:
+        linear-gradient(
+            135deg,
+            #3b82f6,
+            #2563eb
+        );
+
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 10px 25px rgba(37,99,235,0.5);
+}
+
+.hidden {
+    display: none;
+}
+
+#loading {
+    margin-top: 25px;
+}
+
+.spinner {
+    width: 60px;
+    height: 60px;
+
+    margin: auto;
+
+    border: 5px solid rgba(255,255,255,0.2);
+
+    border-top: 5px solid white;
+
+    border-radius: 50%;
+
+    animation: spin 1s linear infinite;
+}
+
+#loading p {
+    margin-top: 15px;
+    color: white;
+}
+
+@keyframes spin {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+#result {
+    margin-top: 25px;
+    color: white;
+}
+
+#result img {
+    margin-top: 15px;
+
+    width: 100%;
+    max-width: 300px;
+
+    border-radius: 15px;
+
+    box-shadow:
+        0 10px 25px rgba(0,0,0,0.3);
+}
+
+#result a {
+    display: inline-block;
+
+    margin-top: 20px;
+
+    text-decoration: none;
+
+    color: white;
+
+    background: #10b981;
+
+    padding: 12px 24px;
+
+    border-radius: 12px;
+
+    transition: 0.3s;
+}
+
+#result a:hover {
+    transform: translateY(-2px);
+}

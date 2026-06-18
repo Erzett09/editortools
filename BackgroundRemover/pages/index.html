@@ -7,6 +7,32 @@
     <link rel="stylesheet" href="{{ url_for('static',filename='css/style.css') }}"/>
 </head>
 <body>
-    <h1>Hello world</h1>
+    <header>
+        <div class="navbar">
+            <div class="logo">
+                <!-- logo here -->
+                 <h1>AI.ZET</h1>
+            </div>
+
+            <div class="account">
+                <div class="button-register">Register</div>
+                <div class="button-login">Login</div>
+            </div>
+        </div>
+    </header>
+
+    <section class="main-section">
+        <div class="container-poster">
+            <img src="{{ url_for('static',filename='images/AI.ZET-BACKGROUND-REMOVER.png') }}" class="poster"/>
+        </div>
+
+        <div class="container-main">
+                <h2>Interested? try it now<br>AI.ZET BACKGROUND REMOVER</h2>
+                <div class="try-box">
+                    <div class="try-button" onclick="window.location.href = '/post-image'">Try now</div>
+                    <p>click this button, to redirect to image post page</p>
+                </div>
+        </div>
+    </section>
 </body>
 </html>

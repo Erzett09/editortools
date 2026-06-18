@@ -3,3 +3,133 @@
     padding: 0;
     box-sizing: border-box;
 }
+
+header {
+    width: 100%;
+    height: 5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    top: 0;
+}
+
+header .navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to right, rgb(116, 255, 255),rgb(157, 255, 255),rgb(120, 230, 255),rgb(136, 198, 255));
+}
+
+header .navbar .logo h1 {
+    color: rgb(255, 255, 255);
+    letter-spacing: 0.3rem;
+    font-weight: bold;
+    text-shadow: 2px 4px 5px rgba(0,0,0,0.2);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin-left:1rem ;
+}
+
+header .navbar .account {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    margin-right: 1rem;
+}
+
+header .navbar .account .button-register {
+    background: rgb(255, 255, 255);
+    padding: 1rem;
+    border-radius: 1rem;
+    cursor: pointer;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 1.2rem;
+}
+
+header .navbar .account .button-login {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 1.2rem;
+    cursor: pointer;
+}
+
+.main-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(140deg,blue,black,blue,aqua);
+}
+
+.main-section .container-poster .poster {
+    width: 22rem;
+    height: 23rem;
+    border-radius: 2rem;
+    border: 2px solid aqua;
+    box-shadow: 3px 5px 5px 6px rgba(0,0,0,0.2);
+}
+
+.main-section .container-poster {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* margin-left: 2rem; */
+    width: 50%;
+}
+
+.main-section .container-main {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    width: 50%;
+}
+
+.main-section .container-main h2 {
+    color: aliceblue;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif ;
+    margin-top: 3rem;
+    margin-bottom: 3rem;
+}
+
+.main-section .container-main .try-box {
+    background: #ffff;
+    border: 1px solid rgb(230, 230, 230);
+    padding: 6rem;
+    border-radius: 1rem;
+    box-shadow: 4px 5px 6px 2px rgba(0,0,0,0.2);
+    transition: all .3s ease-in-out;
+}
+
+.main-section .container-main .try-box .try-button {
+    border: 1px solid aqua;
+    padding: 1.40rem 2.50rem;
+    border-radius: 1rem;
+    color: aliceblue;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 0.4rem;
+    text-shadow: 3px 5px 4px rgba(0,0,0,0.2);
+    cursor: pointer;
+    background: linear-gradient(150deg, rgb(24, 118, 118),rgb(48, 109, 113),rgb(36, 110, 117),rgb(84, 146, 146));
+    transition: all .3s ease-in-out;
+    text-align: center;
+    font-size: 1.50rem;
+}
+
+.main-section .container-main .try-box .try-button:hover {
+    background: linear-gradient(150deg, rgb(29, 139, 139),rgb(60, 134, 139),rgb(45, 137, 145),rgb(98, 170, 170));
+}
+
+.main-section .container-main .try-box:hover {
+    box-shadow: 6px 7px 10px 10px rgba(255,255,255,1);
+}
+
+.main-section .container-main .try-box p {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin-top: 2rem;
+}

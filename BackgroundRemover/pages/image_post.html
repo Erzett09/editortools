@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Background Remover</title>
+    <link rel="stylesheet" href="{{ url_for('static',filename='css/post.css') }}">
+</head>
+<body>
+
+     <header>
+        <div class="navbar">
+            <div class="logo">
+                <!-- logo here -->
+                 <h1>AI.ZET</h1>
+            </div>
+
+            <div class="account">
+                <div class="button-register">Register</div>
+                <div class="button-login">Login</div>
+            </div>
+        </div>
+    </header>
+
+    <div class="container">
+    <div class="card">
+        <h1>Background Remover</h1>
+        <p class="subtitle">
+            Upload your image and remove the background instantly.
+        </p>
+
+        <form id="uploadForm">
+            <label for="imageInput" class="upload-box">
+                <span>📷 Choose Image</span>
+                <input
+                    type="file"
+                    name="images"
+                    id="imageInput"
+                    accept="image/*"
+                    required
+                >
+            </label>
+
+            <button type="submit" id="submit-button">
+                Remove Background
+            </button>
+        </form>
+
+        <div id="loading" class="hidden">
+            <div class="spinner"></div>
+            <p>Processing image...</p>
+        </div>
+
+        <div id="result"></div>
+    </div>
+</div>
+    <script>
+        const form = document.getElementById("uploadForm");
+const loading = document.getElementById("loading");
+const result = document.getElementById("result");
+const submitButton = document.getElementById('submit-button')
+
+form.addEventListener("submit", async (e) => {
+    e.preventDefault();
+
+    loading.classList.remove("hidden");
+    result.innerHTML = "";
+
+    const formData = new FormData(form);
+
+    try{
+        const response = await fetch("/remove-bg",{
+            method:"POST",
+            body:formData
+        });
+
+        const data = await response.json();
+
+
+        loading.classList.add("hidden");
+        submitButton.disabled = true
+
+        result.innerHTML = `
+            <h2>Finished</h2>
+            <a href="/download?file=${data.result}">
+                Download Image
+            </a>
+        `;
+
+        submitButton.disabled = false
+    }
+    catch(error){
+        loading.classList.add("hidden");
+        alert("Error processing image");
+        console.log(error)
+    }
+});
+    </script>
+
+</body>
+</html>
